@@ -96,7 +96,7 @@ CHECKS = [
 
 def main():
     if len(sys.argv) != 2:
-        print("Usage: python hash_threat_checker.py <path-to-file>")
+        print("Usage: python file_integrity_checker.py <path-to-file>")
         sys.exit(1)
     path = sys.argv[1]
     if not os.path.isfile(path):
